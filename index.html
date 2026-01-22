@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>API Rate Limiter & Fraud Engine Demo</h1>
+
+    <!-- Step 1: Create API Key -->
+    <section>
+      <h2>1️⃣ Create API Key</h2>
+      <input type="text" id="clientName" placeholder="Enter client name">
+      <button id="createApiKeyBtn">Create API Key</button>
+      <p id="apiKeyOutput"></p>
+    </section>
+
+    <!-- Step 2: Post Transaction -->
+    <section>
+      <h2>2️⃣ Post Transaction</h2>
+      <input type="text" id="apiKeyInput" placeholder="Enter API key">
+      <button id="postTransactionBtn">Send Transaction</button>
+      <p id="transactionOutput"></p>
+    </section>
+
+    <!-- Step 3: Verify Ledger -->
+    <section>
+      <h2>3️⃣ Verify Ledger</h2>
+      <button id="verifyLedgerBtn">Verify Ledger</button>
+      <p id="ledgerStatus"></p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
